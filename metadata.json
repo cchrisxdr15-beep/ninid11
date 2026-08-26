@@ -1,0 +1,6 @@
+{
+  "name": "SmartSanitary IoT - ระบบติดตามตู้กดผ้าอนามัยอัจฉริยะ",
+  "description": "ระบบแดชบอร์ดติดตามสถานะตู้จ่ายผ้าอนามัยอัจฉริยะตามห้องน้ำหญิงในวิทยาลัย แสดงสต็อกคงเหลือแต่ละช่องแบบเรียลไทม์ ยอดเงิน การแจ้งเตือนซ่อมบำรุง และแผนที่จุดติดตั้งสำหรับนักศึกษาและเจ้าหน้าที่",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
